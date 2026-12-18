@@ -1,0 +1,53 @@
+name: Check
+
+# Every pull request: the scripts pass oxlint, every entry has the right shape and a good
+# thumbnail, and each entry the pull request adds or changes links to a public repository whose
+# scene renders a frame with reel. It runs the linked project's code in a headless browser, so it
+# runs on `pull_request` (no secrets, a read-only token), never `pull_request_target`.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.18
+      - run: npm ci
+      - run: npm run lint
+      # The index is made again on main (index.yml): a pull request only has to have good entries.
+      - run: node scripts/index.mjs --check --entries
+      # reel from its repository until @js-stack/reel is on npm; then REEL_BIN can be left out
+      # (validate.mjs runs `npx --yes @js-stack/reel`) and these three steps go.
+      - uses: actions/checkout@v4
+        with:
+          repository: tv-stack/reel
+          path: .reel-cli
+          submodules: recursive
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: .reel-cli/package.json
+      - run: pnpm install --frozen-lockfile
+        working-directory: .reel-cli
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+      - name: Render the entries this change adds or edits
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+            node scripts/validate.mjs --since "origin/$GITHUB_BASE_REF"
+          else
+            node scripts/validate.mjs --since HEAD~1
+          fi
+        env:
+          REEL_BIN: node ${{ github.workspace }}/.reel-cli/packages/reel/bin/reel.js
+          REEL_CHROME: /usr/bin/google-chrome
+          GITHUB_TOKEN: ${{ github.token }}
