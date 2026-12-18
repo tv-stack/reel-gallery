@@ -1,0 +1,18 @@
+{
+  "name": "reel-gallery",
+  "private": true,
+  "description": "Links to reel projects people share from their own GitHub repositories, for Reel Studio's Gallery",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "lint": "oxlint",
+    "index": "node scripts/index.mjs",
+    "check": "node scripts/index.mjs --check",
+    "validate": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "oxlint": "^1.98.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["unicorn", "import"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "ignorePatterns": ["**/node_modules/**", ".reel-cli/**"],
+  "rules": {
+    "unicorn/consistent-function-scoping": "off"
+  }
+}
