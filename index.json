@@ -2,28 +2,28 @@
   "version": 1,
   "entries": [
     {
-      "slug": "tv-stack-charts",
+      "slug": "vie-stack-charts",
       "title": "Charts",
       "author": "vie-stack",
       "description": "Bars, a donut and lines that grow in by frame, from a JSON file.",
       "url": "https://github.com/vie-stack/reel/tree/main/examples/charts",
-      "thumbnail": "entries/tv-stack-charts.jpg"
+      "thumbnail": "entries/vie-stack-charts.jpg"
     },
     {
-      "slug": "tv-stack-title-intro",
+      "slug": "vie-stack-title-intro",
       "title": "Title intro",
       "author": "vie-stack",
       "description": "A six-second title: a kicker, a title that springs in, an accent line that draws itself, and a fade to black.",
       "url": "https://github.com/vie-stack/reel/tree/main/examples/title-intro",
-      "thumbnail": "entries/tv-stack-title-intro.jpg"
+      "thumbnail": "entries/vie-stack-title-intro.jpg"
     },
     {
-      "slug": "tv-stack-transitions",
+      "slug": "vie-stack-transitions",
       "title": "Transitions",
       "author": "vie-stack",
       "description": "Scenes joined with fade, crossfade, slide and wipe.",
       "url": "https://github.com/vie-stack/reel/tree/main/examples/transitions",
-      "thumbnail": "entries/tv-stack-transitions.jpg"
+      "thumbnail": "entries/vie-stack-transitions.jpg"
     }
   ]
 }

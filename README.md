@@ -17,7 +17,7 @@ This repository holds **links only**, never project code. Each entry is two smal
   "author": "vie-stack",
   "description": "A six-second title with a kicker, a spring and a fade to black.",
   "url": "https://github.com/vie-stack/reel/tree/main/examples/title-intro",
-  "thumbnail": "tv-stack-title-intro.jpg"
+  "thumbnail": "vie-stack-title-intro.jpg"
 }
 ```
 
