@@ -30,7 +30,7 @@ jobs:
       # (validate.mjs runs `npx --yes @js-stack/reel`) and these three steps go.
       - uses: actions/checkout@v4
         with:
-          repository: tv-stack/reel
+          repository: vie-stack/reel
           path: .reel-cli
           submodules: recursive
       - uses: pnpm/action-setup@v4

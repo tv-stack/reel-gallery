@@ -45,7 +45,7 @@ Do not edit `index.json`: it is made from the entries after a merge.
 
 ## 3. Propose it
 
-Open https://github.com/tv-stack/reel-gallery/upload/main/entries, drop both files, and choose
+Open https://github.com/vie-stack/reel-gallery/upload/main/entries, drop both files, and choose
 **Propose changes**: GitHub forks the repository for you and opens a pull request. (Or fork, commit
 the two files and open the pull request yourself.)
 

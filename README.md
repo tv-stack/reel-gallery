@@ -1,6 +1,6 @@
 # reel-gallery
 
-Videos people make with [reel](https://github.com/tv-stack/reel) and share from their own public
+Videos people make with [reel](https://github.com/vie-stack/reel) and share from their own public
 GitHub repositories. Reel Studio's **Gallery** lists them: open one and you get a copy of the
 project to edit, in the online studio or in `reel studio`.
 
@@ -14,16 +14,16 @@ This repository holds **links only**, never project code. Each entry is two smal
 ```json
 {
   "title": "Title intro",
-  "author": "tv-stack",
+  "author": "vie-stack",
   "description": "A six-second title with a kicker, a spring and a fade to black.",
-  "url": "https://github.com/tv-stack/reel/tree/main/examples/title-intro",
-  "thumbnail": "tv-stack-title-intro.jpg"
+  "url": "https://github.com/vie-stack/reel/tree/main/examples/title-intro",
+  "thumbnail": "vie-stack-title-intro.jpg"
 }
 ```
 
 `index.json` is made from the entries by `scripts/index.mjs` (the **Index** workflow does it on
 `main`); the studio reads it from
-`https://raw.githubusercontent.com/tv-stack/reel-gallery/main/index.json`.
+`https://raw.githubusercontent.com/vie-stack/reel-gallery/main/index.json`.
 
 ## Add yours
 
